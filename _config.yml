@@ -1,4 +1,14 @@
-title: My Professional Learning
-description: Engineering, Careers, Knowledge and Technology
+
+title: "My Professional Learning"
+description: "Engineering knowledge, mechanical maintenance, government and private jobs, education, career guidance and technology."
 theme: minima
-author: Goutam
+author: "Goutam"
+
+url: "https://goutam1494.github.io"
+baseurl: ""
+lang: "en"
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
