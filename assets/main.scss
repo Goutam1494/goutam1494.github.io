@@ -81,6 +81,18 @@ body {
   text-decoration: none !important;
   background: #ffffff;
 }
+@media (max-width: 600px) {
+  .category-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .category-card {
+    padding: 18px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
 
 .category-card h3 {
   color: var(--primary);
