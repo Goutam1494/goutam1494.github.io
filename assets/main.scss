@@ -225,3 +225,53 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+/* ===== MOBILE CATEGORY DESIGN ===== */
+
+@media screen and (max-width: 600px) {
+
+  .category-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .category-card {
+    display: block;
+    padding: 16px 12px;
+    background: #ffffff;
+    border: 1px solid #dbeafe;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    text-decoration: none !important;
+    min-width: 0;
+  }
+
+  .category-card h3 {
+    font-size: 16px;
+    line-height: 1.4;
+    color: #1456a0;
+    margin-top: 10px;
+  }
+
+  .category-card p {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #62748a;
+  }
+
+  .category-icon {
+    font-size: 24px;
+  }
+
+  .section-block {
+    margin-top: 25px;
+    margin-bottom: 25px;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+}
