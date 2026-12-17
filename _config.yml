@@ -8,6 +8,10 @@ url: "https://goutam1494.github.io"
 baseurl: ""
 lang: "en"
 
+header_pages:
+  - about.md
+  - contact.md
+
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
