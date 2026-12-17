@@ -11,7 +11,8 @@ lang: "en"
 header_pages:
   - about.md
   - contact.md
-
+  - privacy-policy.md
+  - disclaimer.md
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
